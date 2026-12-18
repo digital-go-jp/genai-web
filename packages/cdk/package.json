@@ -39,7 +39,7 @@
     "@aws-sdk/credential-providers": "^3.1147.0",
     "@aws-sdk/lib-dynamodb": "^3.1147.0",
     "@aws-sdk/s3-request-presigner": "^3.1147.0",
-    "@aws-solutions-constructs/aws-cloudfront-s3": "^2.105.0",
+    "@aws-solutions-constructs/aws-cloudfront-s3": "^2.107.1",
     "@cdklabs/deploy-time-build": "^0.1.11",
     "@smithy/protocol-http": "^5.6.2",
     "@smithy/signature-v4": "^5.7.4",
