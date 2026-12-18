@@ -18,11 +18,11 @@
     "@digital-go-jp/tailwind-theme-plugin": "^1.0.1",
     "@floating-ui/react": "^0.27.20",
     "@headlessui/react": "^2.2.10",
-    "@hookform/resolvers": "^5.9.1",
+    "@hookform/resolvers": "^5.9.2",
     "aws-amplify": "^6.22.1",
     "file-type": "^22.1.1",
-    "immer": "^11.1.21",
-    "mermaid": "^12.1.0",
+    "immer": "^11.2.9",
+    "mermaid": "^12.2.0",
     "react": "^19.2.7",
     "react-color": "^2.19.3",
     "react-dom": "^19.2.7",
@@ -30,26 +30,26 @@
     "react-hook-form": "^7.89.0",
     "react-icons": "^5.7.0",
     "react-markdown": "^10.1.0",
-    "react-router": "^8.4.0",
+    "react-router": "^8.5.2",
     "react-signature-canvas": "^1.0.6",
     "remark-breaks": "^4.0.0",
     "remark-directive": "^4.0.0",
     "remark-directive-rehype": "^1.0.0",
     "remark-gfm": "^4.0.1",
-    "swr": "^2.5.0",
+    "swr": "^2.5.1",
     "unist-util-visit": "^5.1.0",
-    "zustand": "^5.0.14"
+    "zustand": "^5.0.15"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.7",
     "@types/react": "^19.2.17",
     "@types/react-color": "^3.0.13",
     "@types/react-dom": "^19.2.3",
     "@types/react-signature-canvas": "^1.0.7",
-    "@vitejs/plugin-react": "^6.1.2",
+    "@vitejs/plugin-react": "^6.3.0",
     "shiki": "^4.5.0",
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.5"
   }
 }

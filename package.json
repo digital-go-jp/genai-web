@@ -27,15 +27,15 @@
     "esbuild": "^0.28.2",
     "jsdom": "^30.1.2",
     "typescript": "^6.0.3",
-    "vite": "^8.3.3",
-    "vitest": "^5.0.3",
-    "zod": "^4.6.5"
+    "vite": "^8.3.8",
+    "vitest": "^5.1.0",
+    "zod": "^4.6.7"
   },
   "workspaces": [
     "packages/*"
   ],
   "engines": {
-    "node": "24.22.1",
+    "node": "24.24.0",
     "npm": "12.0.1"
   },
   "engineStrict": true,
